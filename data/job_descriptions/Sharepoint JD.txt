@@ -1,0 +1,19 @@
+﻿Job Description
+
+Job title: Contract
+Duration: 6 Months
+
+We are looking for a skilled SharePoint Migration Specialist to lead enterprise content migration projects to Microsoft 365, with a strong focus on migrations from legacy SharePoint versions to SharePoint Online. The candidate must possess deep knowledge of SharePoint architecture, Microsoft 365 services, tools, and governance practices, along with hands-on experience minimum 5 years using industry-standard migration tools.
+Key Responsibilities:
+• Plan, coordinate, and execute migrations to Microsoft 365, including:
+• SharePoint on-premises (2010/2013/2016) to SharePoint Online
+• File shares/network drives to SharePoint Online or OneDrive for Business
+• Google Workspace (Google Drive, Google Sites) to SharePoint/OneDrive (as required)
+• Conduct detailed content assessments, including content inventory, dependency analysis, and remediation planning.
+• Analyse existing SharePoint environments for customizations, workflows, and permissions to inform migration strategy.
+• Utilize tools such as ShareGate, Metalogix, AvePoint, Mover.io, and PowerShell scripts to carry out migrations.
+• Collaborate with stakeholders to define migration requirements, timelines, and communication plans.
+• Ensure post-migration validation, issue resolution, and user acceptance testing.
+• Implement best practices for SharePoint Online information architecture, security, compliance, and governance.
+• Provide technical documentation, knowledge transfer, and training to users and IT staff.
+

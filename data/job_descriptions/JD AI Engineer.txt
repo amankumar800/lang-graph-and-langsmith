@@ -1,0 +1,34 @@
+Job Description: AI Engineer with Expertise in LLM Frameworks 
+Position: AI Engineer 
+Location: Remote 
+Company: JMR Technologies 
+Role: Temporary 
+About Us: 
+At JMR Technologies, we are at the forefront of AI innovation, developing cutting-edge solutions that harness the power of Large Language Models (LLMs) and advanced AI technologies. We are seeking a dedicated AI Engineer with substantial experience in LLM frameworks, a strong command of Python, and a deep understanding of its frameworks like Django and Flask. Join our team and contribute to shaping the future of AI. 
+Responsibilities: 
+     Develop and deploy advanced AI tools using LLM frameworks such as Autogen (MultiAgent Framework), LangChain, or CrewAI. 
+     Fine-tune LLMs with specific datasets to optimize performance for diverse use cases. 
+     Enhance your expertise in data preparation, fine-tuning procedures, and addressing associated challenges. 
+     Implement Retrieval-Augmented Generation (RAG) to combine retrieval-based methods with generative models, enhancing outcomes in applications like question answering and document summarization. 
+     Collaborate with cross-functional teams to integrate AI solutions into products and services. 
+Skills Required: 
+     Python Proficiency: 
+     - Over 3 years of experience in Python programming. 
+     - Strong knowledge of Python frameworks such as Django and Flask.
+     LLM Framework Expertise: 
+     - Hands-on experience with frameworks like Autogen, LangChain, or CrewAI. 
+     - Competency in implementing Agents using Autogen, LangGraph, CrewAI or any other LLM Frameworks. 
+     Data and Prompt Engineering: 
+     - Expertise in Prompt Engineering: Crafting precise prompts for targeted responses from LLMs. 
+     - Mastery in Contextual Prompting: Maintaining conversational context for coherent dialogue with LLMs. 
+    Addressing LLM Challenges: 
+     - Strategies for mitigating LLM hallucinations, ensuring accurate and logical responses from models. 
+     Additional Skills: 
+     - Familiarity with Azure OpenAI, LLAMA2, Falcon, or other comparable models. 
+    - Strong problem-solving skills and the ability to work independently and collaboratively. 
+Qualifications: 
+     Bachelors or Masters degree in computer science, AI, Machine Learning, or a related field. 
+     Proven track record of developing AI/ML solutions in a professional setting. 
+     Strong analytical skills and a passion for turning data into actionable insights. 
+     Excellent communication and teamwork abilities.
+

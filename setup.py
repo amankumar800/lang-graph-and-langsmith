@@ -1,0 +1,70 @@
+from setuptools import setup, find_packages
+
+with open("README.md", "r", encoding="utf-8") as fh:
+    long_description = fh.read()
+
+setup(
+    name="resume-ranking-mcp",
+    version="1.0.0",
+    author="Resume Ranking Team",
+    author_email="team@resume-ranking.com",
+    description="MCP Server for Resume Ranking and Analysis",
+    long_description=long_description,
+    long_description_content_type="text/markdown",
+    url="https://github.com/yourorg/resume-ranking-mcp",
+    packages=find_packages(where="src"),
+    package_dir={"": "src"},
+    classifiers=[
+        "Development Status :: 4 - Beta",
+        "Intended Audience :: Developers",
+        "License :: OSI Approved :: MIT License",
+        "Operating System :: OS Independent",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+    ],
+    python_requires=">=3.9",
+    install_requires=[
+        "mcp>=1.0.0",
+        "pydantic>=2.5.0",
+        "numpy>=1.24.3",
+        "pandas>=2.1.4",
+        "scikit-learn>=1.3.0",
+        "openai>=1.12.0",
+        "pypdfium2>=4.23.1",
+        "pypdf>=3.15.4",
+        "pdf2image>=1.16.3",
+        "pytesseract>=0.3.10",
+        "docling>=1.5.0",
+        "docx2pdf>=0.8",
+        "pywin32>=306",
+        "python-dotenv>=1.0.0",
+        "aiofiles>=23.2.1",
+        "uvloop>=0.19.0",
+        "tenacity>=8.2.3",
+        "python-json-logger>=2.0.7",
+        "tqdm>=4.65.0",
+        "azure-identity>=1.14.0",
+        "azure-keyvault-secrets>=4.7.0",
+        "aiohttp>=3.8.5",
+        "asyncio-mqtt>=0.16.1",
+        "typing-extensions>=4.7.1",
+    ],
+    extras_require={
+        "dev": [
+            "pytest>=7.4.0",
+            "pytest-asyncio>=0.21.1",
+            "black>=23.7.0",
+            "flake8>=6.0.0",
+        ],
+    },
+    entry_points={
+        "console_scripts": [
+            "resume-ranking-mcp=mcp.server:main",
+        ],
+    },
+    include_package_data=True,
+    zip_safe=False,
+)

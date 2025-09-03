@@ -1,0 +1,37 @@
+# Complete MCP Server Implementation - All Files
+
+## Project Structure
+```
+resume-ranking-mcp/
+├── src/
+│   ├── core/
+│   │   ├── analyzers.py          # (Copy from your attachment 1)
+│   │   ├── basic_info.py         # (Copy from your attachment 2)
+│   │   ├── config.py             # (Copy from your attachment 3)
+│   │   ├── inflation.py          # (Copy from your attachment 4)
+│   │   └── parsers.py            # (Copy from your attachment 6)
+│   ├── mcp/
+│   │   ├── __init__.py
+│   │   ├── server.py
+│   │   ├── handlers.py
+│   │   ├── tools.py
+│   │   └── error_handler.py
+│   ├── utils/
+│   │   ├── __init__.py
+│   │   └── config_manager.py
+│   └── __init__.py
+├── data/
+│   ├── resumes/
+│   │   └── .gitkeep
+│   ├── job_descriptions/
+│   │   └── .gitkeep
+│   └── outputs/
+│       └── .gitkeep
+├── tests/
+│   └── __init__.py
+├── .env
+├── .gitignore
+├── requirements.txt
+├── setup.py
+├── README.md
+└── mcp_config.json

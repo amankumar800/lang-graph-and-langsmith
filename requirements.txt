@@ -1,0 +1,52 @@
+# Core dependencies
+python-dotenv
+numpy
+pandas
+scikit-learn
+typing-extensions
+
+
+# MCP Server Framework - let MCP choose compatible pydantic version
+mcp
+# pydantic will be automatically installed by MCP with correct version
+
+
+# PDF Processing & Document Handling
+pypdf
+pypdfium2
+pdf2image
+pytesseract
+docling
+docx2pdf
+
+
+# Azure OpenAI & AI Services
+openai
+azure-identity
+azure-keyvault-secrets
+
+
+# Async Support & Networking
+aiohttp
+aiofiles
+uvloop
+
+
+# Error Handling & Retry Logic
+tenacity
+
+
+# Logging & Utils
+python-json-logger
+tqdm
+
+
+# Windows Support (only install on Windows)
+pywin32
+
+
+# Development & Testing (Optional)
+pytest
+pytest-asyncio
+black
+flake8
